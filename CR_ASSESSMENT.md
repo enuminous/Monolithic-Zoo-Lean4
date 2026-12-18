@@ -66,8 +66,8 @@ No row is marked CR-proved. No row is marked globally non-confluent. N/A applies
 ## Aggregate triage
 
 - 46/46 animals have an explicit assessment entry in this pass.
-- 26 are classified as functional/current-model CR-not-applicable.
-- 18 are transition candidates requiring a source-grounded relation.
+- 30 are classified as functional/current-model CR-not-applicable.
+- 15 are transition candidates requiring a source-grounded relation.
 - 1 is unresolved scope (FALCON).
 - 0 are CR-proved.
 - 0 are established non-confluent.
